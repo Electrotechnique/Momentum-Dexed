@@ -11,6 +11,19 @@ the sequencer, the ensemble and reverb, MIDI and settings all work as on Momentu
 and the transfers to and from Dexed work, and 16 notes with the effects on use under 40% CPU.
 What's still to be checked on the hardware is in [TESTING.md](TESTING.md).
 
+## Installing
+
+The firmware is `MomentumDexed_V1.00.hex` on the
+[release page](https://github.com/Electrotechnique/Momentum-Dexed/releases/latest).
+
+- **From your browser:** the [web flasher](https://electrotechnique.cc/flash/?synth=momentum&fw=dexed)
+  installs Momentum-Dexed in Chrome, Edge or Opera on a computer, with nothing to install, whatever
+  firmware Momentum has now.
+- **With the Teensy Loader:** open the [Teensy Loader](https://www.pjrc.com/teensy/loader.html),
+  **File > Open HEX File**, choose the `.hex` file, and press the program button on the Teensy.
+- **From the SD card**, once Momentum-Dexed is installed: copy a new `.hex` file to the root of the
+  card, switch on, and choose **Update**. Settings are kept.
+
 ## Licence
 
 Synth_Dexed is GPLv3, so this firmware is GPLv3 (see LICENSE). It can be built and sold,
